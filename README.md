@@ -1,6 +1,6 @@
-# Security
+# Security-Public
 
-Private repository containing security architecture templates, disaster recovery tooling, and defensive automation scripts.
+Public repository containing security architecture templates, disaster recovery tooling, and defensive automation scripts.
 
 ## Repository Index
 

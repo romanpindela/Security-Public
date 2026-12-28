@@ -103,8 +103,8 @@ Unblock-File -Path ".\Data-Recovery-Vault.ps1"
 ### 5. Clone the ready-to-use empty template
 
 ```powershell
-git clone git@github.com:romanpindela/Security.git
-Copy-Item -Path ".\Security\Data-Recovery-Vault\template\DR Vault" -Destination "D:\Backups\DR Vault" -Recurse
+git clone git@github.com:romanpindela/Security-Public.git
+Copy-Item -Path ".\Security-Public\Data-Recovery-Vault\template\DR Vault" -Destination "D:\Backups\DR Vault" -Recurse
 ```
 
 ## Assets
