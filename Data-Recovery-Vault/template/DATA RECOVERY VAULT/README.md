@@ -1,11 +1,11 @@
-# Data Recovery Vault
+# DATA RECOVERY VAULT
 
 Centralized **Incident-Ready Data Recovery Vault (v2)** organized strictly in disaster recovery order (`00` -> `07`, with `99_Archive` pinned at the bottom).
 
 ## Directory Structure
 
 ```text
-Data Recovery Vault/
+DATA RECOVERY VAULT/
 ├── 00_START_HERE/              # Step-by-step runbook, emergency contacts, network map, RTO/RPO matrix
 ├── 01_Secrets_and_Keys/        # Encrypted container ONLY (KeePass .kdbx / VeraCrypt / 7z AES-256)
 ├── 02_Network_and_Security/    # Firewall, router, switch, VPN, DNS configs and public certificates

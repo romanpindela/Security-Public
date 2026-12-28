@@ -6,7 +6,7 @@ Public repository containing security architecture templates, disaster recovery 
 
 | Tool / Template | Description |
 | :--- | :--- |
-| [Data-Recovery-Vault](./Data-Recovery-Vault/) | PowerShell generator (`Data-Recovery-Vault.ps1`) and ready-to-clone `Data Recovery Vault` empty folder structure template with operational `README.md`. |
+| [Data-Recovery-Vault](./Data-Recovery-Vault/) | PowerShell generator (`Data-Recovery-Vault.ps1`) and ready-to-clone `DATA RECOVERY VAULT` empty folder structure template with operational `README.md`. |
 
 ## Author
 

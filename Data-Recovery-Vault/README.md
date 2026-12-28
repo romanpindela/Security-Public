@@ -11,8 +11,8 @@ Automated PowerShell generator **and** ready-to-clone Git template for an **Inci
 
 You can use this project in **two ways**:
 
-1. **Run the PowerShell script** (`Data-Recovery-Vault.ps1`) to generate the `Data Recovery Vault` folder hierarchy, `README.md`, and `00_START_HERE/CHANGELOG.md` inside any target directory (with `-WhatIf` support, path safety guardrails, and optional `.gitkeep` files).
-2. **Clone the repository directly** and copy `template/Data Recovery Vault/`, which already contains all 9 empty folders tracked with `.gitkeep` files, `README.md`, and `00_START_HERE/CHANGELOG.md`.
+1. **Run the PowerShell script** (`Data-Recovery-Vault.ps1`) to generate the `DATA RECOVERY VAULT` folder hierarchy, `README.md`, and `00_START_HERE/CHANGELOG.md` inside any target directory (with `-WhatIf` support, path safety guardrails, and optional `.gitkeep` files).
+2. **Clone the repository directly** and copy `template/DATA RECOVERY VAULT/`, which already contains all 9 empty folders tracked with `.gitkeep` files, `README.md`, and `00_START_HERE/CHANGELOG.md`.
 
 ## Technical Architecture
 
@@ -36,7 +36,7 @@ Data-Recovery-Vault/
 ├── README.md                        # Project documentation
 ├── assets/                          # Screenshots, diagrams, and static assets
 └── template/
-    └── Data Recovery Vault/         # Ready-to-clone Incident-Ready structure (v2)
+    └── DATA RECOVERY VAULT/         # Ready-to-clone Incident-Ready structure (v2)
         ├── README.md
         ├── 00_START_HERE/
         │   └── CHANGELOG.md
@@ -65,7 +65,7 @@ Unblock-File -Path ".\Data-Recovery-Vault.ps1"
 | Parameter | Type | Required | Default | Description |
 | :--- | :--- | :---: | :--- | :--- |
 | `-TargetPath` | `string` | Yes* | — | Parent directory where the vault root folder will be created. |
-| `-VaultName` | `string` | No | `Data Recovery Vault` | Custom name for the root vault directory. |
+| `-VaultName` | `string` | No | `DATA RECOVERY VAULT` | Custom name for the root vault directory. |
 | `-IncludeGitKeep` | `switch` | No | `false` | Creates `.gitkeep` inside each subfolder so empty folders stay tracked in Git. |
 | `-Force` | `switch` | No | `false` | Overwrites existing `README.md` and `00_START_HERE\CHANGELOG.md`. |
 | `-WhatIf` | `switch` | No | `false` | Simulates execution without modifying the filesystem. |
@@ -76,7 +76,7 @@ Unblock-File -Path ".\Data-Recovery-Vault.ps1"
 
 ## Usage Examples
 
-### 1. Create the default Incident-Ready `Data Recovery Vault`
+### 1. Create the default Incident-Ready `DATA RECOVERY VAULT`
 
 ```powershell
 .\Data-Recovery-Vault.ps1 -TargetPath "D:\Backups"
@@ -104,7 +104,7 @@ Unblock-File -Path ".\Data-Recovery-Vault.ps1"
 
 ```powershell
 git clone git@github.com:romanpindela/Security-Public.git
-Copy-Item -Path ".\Security-Public\Data-Recovery-Vault\template\Data Recovery Vault" -Destination "D:\Backups\Data Recovery Vault" -Recurse
+Copy-Item -Path ".\Security-Public\Data-Recovery-Vault\template\DATA RECOVERY VAULT" -Destination "D:\Backups\DATA RECOVERY VAULT" -Recurse
 ```
 
 ## Assets

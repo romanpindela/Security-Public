@@ -14,7 +14,7 @@
 .PARAMETER TargetPath
     The parent directory path where the Data Recovery Vault root folder will be created.
 .PARAMETER VaultName
-    Optional custom name for the root vault folder. Defaults to 'Data Recovery Vault'.
+    Optional custom name for the root vault folder. Defaults to 'DATA RECOVERY VAULT'.
 .PARAMETER IncludeGitKeep
     When specified, creates a '.gitkeep' placeholder file in each vault subfolder so the
     empty directory structure can be committed and cloned via Git.
@@ -24,7 +24,7 @@
     Displays detailed script documentation, parameters, and usage examples.
 .EXAMPLE
     .\Data-Recovery-Vault.ps1 -TargetPath "D:\Backups"
-    Creates 'D:\Backups\Data Recovery Vault' with all 9 Incident-Ready subfolders, README.md, and CHANGELOG.md.
+    Creates 'D:\Backups\DATA RECOVERY VAULT' with all 9 Incident-Ready subfolders, README.md, and CHANGELOG.md.
 .EXAMPLE
     .\Data-Recovery-Vault.ps1 -TargetPath "C:\Projects\Recovery" -VaultName "Company-DR-Vault" -IncludeGitKeep
     Creates a custom-named vault with .gitkeep placeholders for Git repository tracking.
@@ -51,7 +51,7 @@ param (
 
     [Parameter(Mandatory = $false)]
     [ValidateNotNullOrEmpty()]
-    [string]$VaultName = 'Data Recovery Vault',
+    [string]$VaultName = 'DATA RECOVERY VAULT',
 
     [Parameter(Mandatory = $false)]
     [switch]$IncludeGitKeep,

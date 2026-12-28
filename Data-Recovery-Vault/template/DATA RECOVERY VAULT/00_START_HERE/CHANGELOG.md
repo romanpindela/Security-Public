@@ -1,4 +1,4 @@
-# Data Recovery Vault - Change Log
+# DATA RECOVERY VAULT - Change Log
 
 Record every vault update, configuration export refresh, and disaster recovery restore test below.
 
